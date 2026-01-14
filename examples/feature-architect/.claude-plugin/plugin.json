@@ -1,0 +1,8 @@
+{
+  "name": "feature-architect",
+  "version": "1.0.0",
+  "description": "Comprehensive feature development with architecture research, scalability analysis, and documentation",
+  "author": "munyamakosa",
+  "commands": ["add-feature"],
+  "agents": ["architecture-researcher", "scalability-architect", "documentation-writer"]
+}

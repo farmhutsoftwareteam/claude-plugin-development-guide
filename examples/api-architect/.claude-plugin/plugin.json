@@ -1,0 +1,14 @@
+{
+  "name": "api-architect",
+  "version": "2.0.0",
+  "description": "World-class API architecture for large-scale AI systems with Next.js",
+  "author": "munyamakosa",
+  "commands": ["build-api", "audit-api"],
+  "agents": [
+    "api-architect",
+    "api-security-auditor",
+    "api-performance-optimizer",
+    "ai-api-specialist",
+    "api-observability-engineer"
+  ]
+}
