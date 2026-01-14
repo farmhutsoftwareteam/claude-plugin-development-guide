@@ -1,3 +1,4 @@
+
 ---
 name: architecture-researcher
 description: Researches industry best practices, design patterns, and tech-specific implementations for features using web search and documentation analysis
