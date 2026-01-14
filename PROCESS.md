@@ -71,23 +71,20 @@ plugin/
 
 #### 3. Reference Implementations (40 min)
 
-**Explored User's Codebases**:
+**Explored Existing Production Codebases**:
 
-1. **freyt365-v2** (Best API Reference):
-   - Location: `/Users/munyamakosa/Documents/Work/freyt365-v2/`
+1. **Primary Reference Implementation** (Best API Patterns):
    - Found: Three-layer architecture (routes → services → data)
    - Found: 17+ service files with clear separation
    - Found: 15+ Zod validators
    - Found: Three-tier authorization (requireAuth, requireAdmin, requireSuperAdmin)
    - Found: CLAUDE.md with 2000+ lines of documentation
 
-2. **menyu** (Simpler Patterns):
-   - Location: `/Users/munyamakosa/Documents/Work/menyu/`
+2. **Secondary Reference Project** (Simpler Patterns):
    - Found: Simpler Hono patterns
    - Found: Modular route organization
 
-3. **seal-ai** (AI Patterns):
-   - Location: `/Users/munyamakosa/Documents/Work/seal-ai/`
+3. **AI Integration Project** (AI-Specific Patterns):
    - Found: Express with AI streaming
    - Found: Prompt management patterns
 
@@ -267,7 +264,7 @@ mkdir -p api-architect/{.claude-plugin,agents,commands}
 - Architecture design with REST principles
 - API versioning strategies
 - Three-layer architecture
-- File structure (freyt365-v2 patterns)
+- File structure (production patterns)
 - Integration patterns
 
 **api-security-auditor.md** (1,038 lines, 60 min):
@@ -634,7 +631,7 @@ find . -type f \( -name "*.md" -o -name "*.json" \) | xargs wc -l
 ### What Worked Well
 
 1. **Planning First**: Using plan mode before implementation saved time
-2. **Reference Implementations**: freyt365-v2 patterns were invaluable
+2. **Reference Implementations**: Production codebase patterns were invaluable
 3. **Web Research**: 2026 best practices ensured modern patterns
 4. **Iterative Development**: P0 first, then expand
 5. **Parallel Agents**: Reduced audit time significantly

@@ -897,7 +897,7 @@ Phase 3: Agent C (Implementation)
 Always analyze user's existing codebase for patterns:
 ```markdown
 Phase 1: Read CLAUDE.md for conventions
-Phase 2: Find best examples (freyt365-v2)
+Phase 2: Find best examples (production codebase)
 Phase 3: Follow established patterns
 ```
 

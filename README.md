@@ -251,7 +251,7 @@ See [BEST_PRACTICES.md](./BEST_PRACTICES.md) for detailed guidelines.
 5. ✅ **Comprehensive docs** - README with examples and workflows
 6. ✅ **Version properly** - Semantic versioning (v2.0.0)
 7. ✅ **Test thoroughly** - Verify JSON, files, integration
-8. ✅ **Reference existing code** - Use proven patterns (freyt365-v2)
+8. ✅ **Reference existing code** - Use proven patterns from production
 
 ---
 
@@ -493,9 +493,9 @@ Phase 2: Conditional Analysis
 
 ### Our Reference Implementations
 
-- freyt365-v2: Excellent API patterns (three-layer architecture)
-- menyu: Simpler Hono patterns
-- seal-ai: AI streaming with Express
+- Primary production codebase: Excellent API patterns (three-layer architecture)
+- Secondary reference project: Simpler Hono patterns
+- AI integration project: AI streaming patterns
 
 ### Community
 
@@ -531,7 +531,7 @@ Built with:
 - Claude Sonnet 4.5
 - Real-world requirements (large-scale AI systems)
 - Industry best practices (2026)
-- Proven patterns (freyt365-v2 codebase)
+- Proven patterns from production codebases
 
 ---
 

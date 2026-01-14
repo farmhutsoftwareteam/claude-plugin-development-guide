@@ -191,7 +191,7 @@ ALWAYS:
    - Better workflow design
 
 2. **Reference Existing Code**
-   - freyt365-v2 patterns were invaluable
+   - Production codebase patterns were invaluable
    - Real-world examples better than theory
    - User's codebase shows preferences
 
@@ -527,7 +527,7 @@ Building Claude Code plugins is both an art and a science. This guide provides t
 - User feedback (iterative improvement)
 
 **Special Thanks**:
-- freyt365-v2 codebase (reference patterns)
+- Production codebases (reference patterns)
 - Claude Code community (inspiration)
 - OWASP, OpenTelemetry, and other standards bodies
 
